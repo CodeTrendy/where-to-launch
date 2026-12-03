@@ -4572,5 +4572,13 @@
     "description": "A daily launch platform where makers launch products and the community upvotes them. A new board starts every day at midnight UTC.",
     "submission_pricing": "free",
     "traffic": null
+  },
+  {
+    "id": "findstack",
+    "name": "Findstack",
+    "url": "https://www.findstack.com/products/add/new",
+    "description": "A B2B software directory where buyers compare SaaS and AI tools by reviews, pricing and features. Makers can submit a free listing, which is reviewed before it goes live.",
+    "submission_pricing": "free_option",
+    "traffic": null
   }
 ]
